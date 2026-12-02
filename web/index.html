@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CrossTide — prediction odds × perps, on Solana</title>
+  <meta name="description" content="Read-only desk that prices Jupiter Prediction crypto odds against Jupiter Perps marks and volatility, plus a Solana perp carry desk." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand">
+        <div class="brand-row">
+          <h1>CrossTide</h1>
+          <span class="pill">Read-only</span>
+        </div>
+        <p>Are the prediction-market odds consistent with the perp market? CrossTide reads Jupiter Prediction crypto odds, prices every strike off the Jupiter Perps mark and volatility, and shows where they disagree. Public APIs only. No keys, no wallet, no orders.</p>
+      </div>
+      <div class="tools">
+        <div class="stamp" id="stamp">Loading snapshot…</div>
+        <button class="btn" id="themeBtn" type="button">Dark</button>
+        <button class="btn primary" id="reloadBtn" type="button">Reload</button>
+      </div>
+    </header>
+
+
+    <nav class="tabs" aria-label="Views">
+      <button class="tab on" type="button" data-view="odds">Odds × Perps <span class="new">new</span></button>
+      <button class="tab" type="button" data-view="perps">Perp carry desk</button>
+    </nav>
+
+    <div id="oddsView">
+      <section class="card">
+        <div class="card-head row">
+          <div>
+            <h2>Prediction odds vs. perp-implied probabilities</h2>
+            <p class="sub" id="oddsStamp">Loading odds…</p>
+          </div>
+          <button class="btn primary" id="liveBtn" type="button">Pull live from Jupiter</button>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Asset">
+            <button type="button" data-asset-btn="SOL" class="on">SOL</button><button type="button" data-asset-btn="ETH">ETH</button><button type="button" data-asset-btn="BTC">BTC</button>
+          </div>
+          <div class="seg" role="group" aria-label="Volatility for the model">
+            <button type="button" data-sigma="realized" class="on">σ realized 30d</button><button type="button" data-sigma="dvol">σ Deribit DVOL</button><button type="button" data-sigma="implied">σ fitted per event</button>
+          </div>
+          <label class="slider">custom σ <input type="range" id="sigmaSlider" min="10" max="200" step="1" value="60" /> <span id="sigmaVal" class="num">60%</span></label>
+        </div>
+        <p class="sub" id="sigmaNow"></p>
+        <section class="kpis" id="oddsKpis"></section>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Odds-implied volatility term structure</h2>
+          <p class="sub">Each dot is one prediction event: the single σ that best fits its liquid strikes (spread ≤ 6 pts, mid 3–97%). Lines show realized and options-implied vol for comparison.</p>
+        </div>
+        <div id="termChart" class="chart-box"></div>
+        <p class="legend"><i class="lg k-above"></i>above-strike ladders <i class="lg k-range"></i>price buckets <i class="lg k-touch"></i>touch / hit markets</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Where odds and the vol model disagree</h2>
+          <p class="sub">Only strikes where the model sits outside the live bid/ask, and the spread is ≤ 8 pts. A gap is a question to investigate, not a trade signal: the model ignores jumps, skew, and resolution-source basis.</p>
+        </div>
+        <div class="table-wrap"><table class="otable"><thead><tr><th>Asset</th><th>Event · outcome</th><th class="r">Bid / Ask</th><th class="r">Model</th><th class="r">Direction</th></tr></thead><tbody id="gapBody"></tbody></table></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head row">
+          <div><h2>Events</h2><p class="sub">Tap an event for its ladder chart and every strike.</p></div>
+          <div class="seg" role="group" aria-label="Market type">
+            <button type="button" data-kind="all" class="on">All</button><button type="button" data-kind="above">Above</button><button type="button" data-kind="range">Range</button><button type="button" data-kind="touch">Touch</button>
+          </div>
+        </div>
+        <div id="evList" class="ev-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>How the model works</h2>
+        <div class="explain">
+          <p><b>Spot S</b> is the Jupiter Perps mark (Solana, oracle-priced). <b>σ</b> is 30-day realized vol from Coinbase daily closes, Deribit DVOL (BTC/ETH), a fitted σ per event, or your slider. τ is time to each market's close.</p>
+          <p><b>Above K at close:</b> P = N(d₂), d₂ = (ln(S/K) − σ²τ/2) / σ√τ. <b>Bucket [lo, hi):</b> N(d₂(lo)) − N(d₂(hi)). <b>Touch H before close:</b> exact first-passage probability for lognormal paths (reflection principle with drift −σ²/2).</p>
+          <p><b>Caveats.</b> Polymarket crypto ladders resolve on Binance spot 1-minute candles and Kalshi on CF Benchmarks; the model uses the Jupiter Perps mark, so a small basis exists. Real returns have fat tails and skew, so far-out strikes usually trade richer than a lognormal says. Nothing here is advice; CrossTide never trades.</p>
+        </div>
+      </section>
+    </div>
+
+    <div id="perpsView" hidden>
+    <p class="disclaimer" id="disclaimer"></p>
+    <div id="banners"></div>
+
+    <section class="kpis" id="kpis"></section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Jupiter Perps — live borrow and open interest</h2>
+        <p class="sub">Hourly borrow paid to the JLP pool, not a funding rate.</p>
+      </div>
+      <div class="table-wrap desk">
+        <table>
+          <thead>
+            <tr>
+              <th>Asset</th>
+              <th class="r">Mark</th>
+              <th class="r">24h</th>
+              <th class="r">Volume</th>
+              <th class="r">Long OI</th>
+              <th class="r">Short OI</th>
+              <th>Long share</th>
+              <th>Utilization L · S</th>
+              <th class="r">Borrow /h L · S</th>
+              <th class="r">Carry APR L · S</th>
+            </tr>
+          </thead>
+          <tbody id="deskBody"></tbody>
+        </table>
+      </div>
+      <div class="mobiles" id="mobileList"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2 id="fundingTitle">Funding venue</h2>
+        <p class="sub" id="fundingSub">Classic hourly funding, when a public endpoint is reachable.</p>
+      </div>
+      <div id="fundingBanner"></div>
+      <div class="table-wrap desk" id="fundingDeskWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Asset</th>
+              <th class="r">Mark</th>
+              <th class="r">24h</th>
+              <th class="r">Volume</th>
+              <th class="r">Long OI</th>
+              <th class="r">Short OI</th>
+              <th>Long share</th>
+              <th class="r">Funding /h L · S</th>
+              <th class="r">Carry APR L · S</th>
+            </tr>
+          </thead>
+          <tbody id="fundingBody"></tbody>
+        </table>
+      </div>
+      <div class="mobiles" id="fundingMobile"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Carry comparison</h2>
+        <p class="sub">Mechanical 24×365 APR. Jupiter borrow and Velocity/Drift funding are different instruments.</p>
+      </div>
+      <div class="table-wrap desk">
+        <table>
+          <thead>
+            <tr>
+              <th>Asset</th>
+              <th class="r">Jupiter mark</th>
+              <th class="r">Funding mark</th>
+              <th class="r">Jupiter APR L · S</th>
+              <th class="r">Funding APR L · S</th>
+            </tr>
+          </thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+      </div>
+      <div class="mobiles" id="compareMobile"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>History</h2><p class="sub" id="histSub">Local snapshots, newest on the right.</p></div>
+      <div class="charts" id="charts"></div>
+    </section>
+
+    <section class="card">
+      <h2>Alerts (dry run)</h2>
+      <div class="alerts" id="alerts"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Telegram commands (sketch)</h2>
+        <p class="sub" id="tgNote"></p>
+      </div>
+      <div class="commands" id="commands"></div>
+    </section>
+
+
+    <section class="card">
+      <h2>Venue status</h2>
+      <div class="sources" id="sources"></div>
+    </section>
+
+    </div>
+
+    <footer class="foot">
+      <span>Built for the Solana Perps and Prediction Markets hackathon. Public APIs only. Open source (MIT).</span>
+      <span><a href="https://hackathons.solana.com/hackathons/perps-and-prediction-markets">Official event</a> · times in ICT (UTC+7)</span>
+    </footer>
+  </main>
+  <script src="./app.js"></script>
+  <script src="./model.js"></script>
+  <script src="./sources.js"></script>
+  <script src="./odds.js"></script>
+</body>
+</html>
