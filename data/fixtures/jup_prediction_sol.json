@@ -1,0 +1,654 @@
+{
+ "generated_at_utc": "2026-12-02T15:12:29.371Z",
+ "spot": {
+  "ETH": 1661.01791562,
+  "BTC": 59314.82778549,
+  "SOL": 71.83795348
+ },
+ "vol": {
+  "SOL": {
+   "realized30d": 0.627749243955486,
+   "realized_source": "Coinbase SOL-USD daily closes, 30 log returns, x sqrt(365)"
+  },
+  "ETH": {
+   "realized30d": 0.6473463522116435,
+   "realized_source": "Coinbase ETH-USD daily closes, 30 log returns, x sqrt(365)",
+   "dvol": 0.6001
+  },
+  "BTC": {
+   "realized30d": 0.5279657393001751,
+   "realized_source": "Coinbase BTC-USD daily closes, 30 log returns, x sqrt(365)",
+   "dvol": 0.49939999999999996
+  }
+ },
+ "inputs": [
+  {
+   "eventId": "POLY-89525",
+   "isActive": true,
+   "volumeUsd": "2932866000000",
+   "volume24hr": "34153000000",
+   "metadata": {
+    "title": "What price will Solana hit in 2026?",
+    "closeTime": "2027-01-01T05:00:00Z",
+    "series": "polymarket"
+   },
+   "markets": [
+    {
+     "marketId": "POLY-701578",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2193 60",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 352000,
+      "sellYesPriceUsd": 300000,
+      "volume": 320617
+     }
+    },
+    {
+     "marketId": "POLY-2467467",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2193 50",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 122000,
+      "sellYesPriceUsd": 104000,
+      "volume": 223058
+     }
+    },
+    {
+     "marketId": "POLY-701579",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2193 40",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 57000,
+      "sellYesPriceUsd": 50000,
+      "volume": 322951
+     }
+    },
+    {
+     "marketId": "POLY-2467468",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2193 30",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 36000,
+      "sellYesPriceUsd": 14000,
+      "volume": 108313
+     }
+    },
+    {
+     "marketId": "POLY-701580",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2193 20",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 25000,
+      "sellYesPriceUsd": 12000,
+      "volume": 288004
+     }
+    },
+    {
+     "marketId": "POLY-2467463",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 140",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 22000,
+      "sellYesPriceUsd": 15000,
+      "volume": 143026
+     }
+    },
+    {
+     "marketId": "POLY-701573",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 160",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 14000,
+      "sellYesPriceUsd": 11000,
+      "volume": 218969
+     }
+    },
+    {
+     "marketId": "POLY-701572",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 180",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 13000,
+      "sellYesPriceUsd": 6000,
+      "volume": 185396
+     }
+    },
+    {
+     "marketId": "POLY-701569",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 240",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 10000,
+      "sellYesPriceUsd": 4000,
+      "volume": 84692
+     }
+    },
+    {
+     "marketId": "POLY-701568",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 260",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 9000,
+      "sellYesPriceUsd": 6000,
+      "volume": 34928
+     }
+    },
+    {
+     "marketId": "POLY-701570",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 220",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 7000,
+      "sellYesPriceUsd": 4000,
+      "volume": 41310
+     }
+    },
+    {
+     "marketId": "POLY-701566",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 300",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 5000,
+      "sellYesPriceUsd": 3000,
+      "volume": 54734
+     }
+    },
+    {
+     "marketId": "POLY-701567",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 280",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 5000,
+      "sellYesPriceUsd": 3000,
+      "volume": 43087
+     }
+    },
+    {
+     "marketId": "POLY-701565",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 320",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 4000,
+      "sellYesPriceUsd": 3000,
+      "volume": 128682
+     }
+    },
+    {
+     "marketId": "POLY-701571",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 200",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 4000,
+      "sellYesPriceUsd": 3000,
+      "volume": 105660
+     }
+    },
+    {
+     "marketId": "POLY-701564",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 400",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 3000,
+      "sellYesPriceUsd": 1000,
+      "volume": 74381
+     }
+    },
+    {
+     "marketId": "POLY-701563",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "\u2191 600",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 2000,
+      "sellYesPriceUsd": 1000,
+      "volume": 190244
+     }
+    }
+   ]
+  },
+  {
+   "eventId": "POLY-1473866",
+   "isActive": true,
+   "volumeUsd": "4858000000",
+   "volume24hr": "4788000000",
+   "metadata": {
+    "title": "Solana price on December 5?",
+    "closeTime": "2026-12-05T17:00:00Z",
+    "series": "polymarket"
+   },
+   "markets": [
+    {
+     "marketId": "POLY-7425178",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "70-80",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 690000,
+      "sellYesPriceUsd": 660000,
+      "volume": 1914
+     }
+    },
+    {
+     "marketId": "POLY-7425175",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "60-70",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 300000,
+      "sellYesPriceUsd": 270000,
+      "volume": 265
+     }
+    },
+    {
+     "marketId": "POLY-7425180",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "80-90",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 32000,
+      "sellYesPriceUsd": 14000,
+      "volume": 268
+     }
+    },
+    {
+     "marketId": "POLY-7425172",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "40-50",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 30000,
+      "sellYesPriceUsd": 7000,
+      "volume": 348
+     }
+    },
+    {
+     "marketId": "POLY-7425184",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "100-110",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 26000,
+      "sellYesPriceUsd": 6000,
+      "volume": 198
+     }
+    },
+    {
+     "marketId": "POLY-7425168",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "<30",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 24000,
+      "sellYesPriceUsd": 3000,
+      "volume": 333
+     }
+    },
+    {
+     "marketId": "POLY-7425186",
+     "provider": "polymarket",
+     "status": "open",
+     "title": ">120",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 23000,
+      "sellYesPriceUsd": 2000,
+      "volume": 357
+     }
+    },
+    {
+     "marketId": "POLY-7425170",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "30-40",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 23000,
+      "sellYesPriceUsd": 4000,
+      "volume": 218
+     }
+    },
+    {
+     "marketId": "POLY-7425173",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "50-60",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 23000,
+      "sellYesPriceUsd": 6000,
+      "volume": 218
+     }
+    },
+    {
+     "marketId": "POLY-7425185",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "110-120",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 10000,
+      "sellYesPriceUsd": 2000,
+      "volume": 391
+     }
+    },
+    {
+     "marketId": "POLY-7425182",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "90-100",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 10000,
+      "sellYesPriceUsd": 2000,
+      "volume": 348
+     }
+    }
+   ]
+  },
+  {
+   "eventId": "POLY-1473865",
+   "isActive": true,
+   "volumeUsd": "4951000000",
+   "volume24hr": "4266000000",
+   "metadata": {
+    "title": "Solana above ___ on December 5?",
+    "closeTime": "2026-12-05T17:00:00Z",
+    "series": "polymarket"
+   },
+   "markets": [
+    {
+     "marketId": "POLY-7425165",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "45",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 1000000,
+      "sellYesPriceUsd": 955000,
+      "volume": 0
+     }
+    },
+    {
+     "marketId": "POLY-7425169",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "60",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 999000,
+      "sellYesPriceUsd": 979000,
+      "volume": 1602
+     }
+    },
+    {
+     "marketId": "POLY-7425167",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "55",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 998000,
+      "sellYesPriceUsd": 969000,
+      "volume": 505
+     }
+    },
+    {
+     "marketId": "POLY-7425166",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "50",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 998000,
+      "sellYesPriceUsd": 975000,
+      "volume": 0
+     }
+    },
+    {
+     "marketId": "POLY-7425171",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "65",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 969000,
+      "sellYesPriceUsd": 937000,
+      "volume": 1954
+     }
+    },
+    {
+     "marketId": "POLY-7425174",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "70",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 700000,
+      "sellYesPriceUsd": 680000,
+      "volume": 68
+     }
+    },
+    {
+     "marketId": "POLY-7425176",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "75",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 220000,
+      "sellYesPriceUsd": 200000,
+      "volume": 63
+     }
+    },
+    {
+     "marketId": "POLY-7425177",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "80",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 43000,
+      "sellYesPriceUsd": 16000,
+      "volume": 24
+     }
+    },
+    {
+     "marketId": "POLY-7425179",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "85",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 22000,
+      "sellYesPriceUsd": 2000,
+      "volume": 735
+     }
+    },
+    {
+     "marketId": "POLY-7425181",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "90",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 2000,
+      "volume": 0
+     }
+    },
+    {
+     "marketId": "POLY-7425183",
+     "provider": "polymarket",
+     "status": "open",
+     "title": "95",
+     "closeTime": 1796490000,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 2000,
+      "volume": 0
+     }
+    }
+   ]
+  },
+  {
+   "eventId": "KXSOLD26-27JAN0100",
+   "isActive": true,
+   "volumeUsd": "218697000000",
+   "volume24hr": "0",
+   "metadata": {
+    "title": "Price of Solana by end of 2026?",
+    "closeTime": "2027-01-01T05:00:00Z",
+    "series": "KXSOLD26"
+   },
+   "markets": [
+    {
+     "marketId": "KXSOLD26-27JAN0100-T49.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "$50 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 990000,
+      "sellYesPriceUsd": 930000,
+      "volume": 2405
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T99.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "100 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 130000,
+      "sellYesPriceUsd": 100000,
+      "volume": 74913
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T149.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "150 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 50000,
+      "sellYesPriceUsd": 10000,
+      "volume": 62664
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T199.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "200 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 30000,
+      "sellYesPriceUsd": 20000,
+      "volume": 46363
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T449.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "450 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 10000,
+      "volume": 8378
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T249.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "250 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 10000,
+      "volume": 8273
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T349.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "350 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 10000,
+      "volume": 7029
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T399.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "400 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 10000,
+      "volume": 5885
+     }
+    },
+    {
+     "marketId": "KXSOLD26-27JAN0100-T299.99",
+     "provider": "kalshi",
+     "status": "open",
+     "title": "300 or above",
+     "closeTime": 1798779600,
+     "pricing": {
+      "buyYesPriceUsd": 20000,
+      "sellYesPriceUsd": 10000,
+      "volume": 2787
+     }
+    }
+   ]
+  }
+ ]
+}
