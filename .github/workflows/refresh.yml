@@ -1,0 +1,51 @@
+name: test-and-refresh
+
+# Tests on every push. Every 30 minutes: pull public read-only data, rebuild the static
+# snapshots and redeploy the static site. No wallet, no keys except the static-host token.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python -m unittest discover -s tests -v
+      - run: node --test tests/*.test.mjs
+
+  refresh-deploy:
+    needs: test
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    env:
+      SURGE_LOGIN: ${{ secrets.SURGE_LOGIN }}
+      SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Perps snapshot (Jupiter Perps, Drift/Velocity)
+        run: python scripts/fetch_snapshot.py
+      - name: Odds snapshot (Jupiter Prediction + model)
+        run: node scripts/build_odds.mjs
+      - name: Deploy static site
+        if: env.SURGE_TOKEN != ''
+        run: npx --yes surge@0.58.1 ./web crosstide.surge.sh
