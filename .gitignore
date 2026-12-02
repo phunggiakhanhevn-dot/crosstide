@@ -9,6 +9,5 @@ node_modules/
 # private working notes (owner/agent planning), never published
 docs/PLAN.md
 docs/PRIVATE_NOTES.md
-submission/*.mp4
-submission/work/
+submission/
 web/.surge/
