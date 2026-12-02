@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+# private working notes (owner/agent planning), never published
+docs/PLAN.md
+docs/PRIVATE_NOTES.md
+submission/*.mp4
+submission/work/
+web/.surge/

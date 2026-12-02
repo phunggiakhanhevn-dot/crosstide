@@ -1,0 +1,410 @@
+{
+  "captured_at_ict": "2026-11-30 22:13:26 ICT",
+  "source_url": "https://data.velocity.exchange/stats/markets",
+  "note": "Official Velocity Data API payload, captured when the live endpoint was reachable. CrossTide uses this file only if both the legacy Drift Data API and the live Velocity endpoint fail. When this file is the source, the desk must label the rows as a cached sample, not live data.",
+  "payload": {
+    "success": true,
+    "markets": [
+      {
+        "symbol": "USDT",
+        "marketIndex": 0,
+        "marketType": "spot",
+        "status": "active",
+        "precision": 6,
+        "limits": {
+          "withdraw": {
+            "max": 9500
+          },
+          "deposit": {
+            "max": 5000000
+          }
+        },
+        "oraclePrice": "0.998823",
+        "baseVolume": "0",
+        "quoteVolume": "0",
+        "deposits": "1344929",
+        "borrows": "156948",
+        "price": "",
+        "priceChange24h": "",
+        "priceChange24hPercent": "",
+        "priceHigh": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        },
+        "priceLow": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        }
+      },
+      {
+        "symbol": "SOL-PERP",
+        "marketIndex": 0,
+        "marketType": "perp",
+        "uiStatus": "visible",
+        "baseAsset": "SOL",
+        "quoteAsset": "USDT",
+        "status": "active",
+        "precision": 9,
+        "limits": {
+          "leverage": {
+            "min": 1,
+            "max": 20
+          },
+          "amount": {
+            "min": 0.01,
+            "max": 16081.91
+          }
+        },
+        "fees": {
+          "maker": -2.5e-05,
+          "taker": 0.0002
+        },
+        "oraclePrice": "70.707104",
+        "markPrice": "70.706000",
+        "baseVolume": "69.580000",
+        "quoteVolume": "4969.228899",
+        "openInterest": {
+          "long": "1861.67",
+          "short": "-1863.4"
+        },
+        "fundingRate": {
+          "long": "-0.00125",
+          "short": "0.00125"
+        },
+        "fundingRate24h": "0.001250",
+        "fundingRateUpdateTs": 1796050825,
+        "price": "71.166829",
+        "priceChange24h": "-1.226863",
+        "priceChange24hPercent": "-1.71",
+        "priceHigh": {
+          "oracle": "72.773892",
+          "fill": "72.299166"
+        },
+        "priceLow": {
+          "oracle": "69.758530",
+          "fill": "70.925069"
+        }
+      },
+      {
+        "symbol": "SOL",
+        "marketIndex": 1,
+        "marketType": "spot",
+        "status": "active",
+        "precision": 9,
+        "limits": {
+          "withdraw": {
+            "max": 117
+          },
+          "deposit": {
+            "max": 33088
+          }
+        },
+        "oraclePrice": "70.707104",
+        "baseVolume": "0",
+        "quoteVolume": "0",
+        "deposits": "2198",
+        "borrows": "25",
+        "price": "",
+        "priceChange24h": "",
+        "priceChange24hPercent": "",
+        "priceHigh": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        },
+        "priceLow": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        }
+      },
+      {
+        "symbol": "BTC-PERP",
+        "marketIndex": 1,
+        "marketType": "perp",
+        "uiStatus": "visible",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "status": "active",
+        "precision": 9,
+        "limits": {
+          "leverage": {
+            "min": 1,
+            "max": 20
+          },
+          "amount": {
+            "min": 0.0001,
+            "max": 19.8183
+          }
+        },
+        "fees": {
+          "maker": -2.5e-05,
+          "taker": 0.0002
+        },
+        "oraclePrice": "58988.611844",
+        "markPrice": "59001.900000",
+        "baseVolume": "0.121400",
+        "quoteVolume": "7237.757865",
+        "openInterest": {
+          "long": "0.9286",
+          "short": "-0.9159"
+        },
+        "fundingRate": {
+          "long": "-0.00125",
+          "short": "0.00125"
+        },
+        "fundingRate24h": "0.001250",
+        "fundingRateUpdateTs": 1796050825,
+        "price": "58944.787147",
+        "priceChange24h": "-836.755259",
+        "priceChange24hPercent": "-1.40",
+        "priceHigh": {
+          "oracle": "60904.884783",
+          "fill": "60553.330000"
+        },
+        "priceLow": {
+          "oracle": "58660.641075",
+          "fill": "58736.190000"
+        }
+      },
+      {
+        "symbol": "wBTC",
+        "marketIndex": 2,
+        "marketType": "spot",
+        "status": "active",
+        "precision": 8,
+        "limits": {
+          "withdraw": {
+            "max": 0
+          },
+          "deposit": {
+            "max": 12
+          }
+        },
+        "oraclePrice": "58988.611844",
+        "baseVolume": "0",
+        "quoteVolume": "0",
+        "deposits": "0",
+        "borrows": "0",
+        "price": "",
+        "priceChange24h": "",
+        "priceChange24hPercent": "",
+        "priceHigh": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        },
+        "priceLow": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        }
+      },
+      {
+        "symbol": "ETH-PERP",
+        "marketIndex": 2,
+        "marketType": "perp",
+        "uiStatus": "visible",
+        "baseAsset": "ETH",
+        "quoteAsset": "USDT",
+        "status": "active",
+        "precision": 9,
+        "limits": {
+          "leverage": {
+            "min": 1,
+            "max": 20
+          },
+          "amount": {
+            "min": 0.001,
+            "max": 632.622
+          }
+        },
+        "fees": {
+          "maker": -2.5e-05,
+          "taker": 0.0002
+        },
+        "oraclePrice": "1637.367339",
+        "markPrice": "1636.990000",
+        "baseVolume": "4.280000",
+        "quoteVolume": "7085.597834",
+        "openInterest": {
+          "long": "12.894",
+          "short": "-15.716"
+        },
+        "fundingRate": {
+          "long": "-0.00125",
+          "short": "0.00125"
+        },
+        "fundingRate24h": "0.001242",
+        "fundingRateUpdateTs": 1796050825,
+        "price": "1644.653667",
+        "priceChange24h": "-17.610776",
+        "priceChange24hPercent": "-1.06",
+        "priceHigh": {
+          "oracle": "1689.007958",
+          "fill": "1686.881667"
+        },
+        "priceLow": {
+          "oracle": "1621.510000",
+          "fill": "1632.652608"
+        }
+      },
+      {
+        "symbol": "wETH",
+        "marketIndex": 3,
+        "marketType": "spot",
+        "status": "active",
+        "precision": 8,
+        "limits": {
+          "withdraw": {
+            "max": 3
+          },
+          "deposit": {
+            "max": 307
+          }
+        },
+        "oraclePrice": "1637.367339",
+        "baseVolume": "0",
+        "quoteVolume": "0",
+        "deposits": "16",
+        "borrows": "0",
+        "price": "",
+        "priceChange24h": "",
+        "priceChange24hPercent": "",
+        "priceHigh": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        },
+        "priceLow": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        }
+      },
+      {
+        "symbol": "HYPE-PERP",
+        "marketIndex": 3,
+        "marketType": "perp",
+        "uiStatus": "visible",
+        "baseAsset": "HYPE",
+        "quoteAsset": "USDT",
+        "status": "active",
+        "precision": 9,
+        "limits": {
+          "leverage": {
+            "min": 1,
+            "max": 10
+          },
+          "amount": {
+            "min": 0.1,
+            "max": 9358
+          }
+        },
+        "fees": {
+          "maker": -2.5e-05,
+          "taker": 0.0002
+        },
+        "oraclePrice": "64.210856",
+        "markPrice": "64.257800",
+        "baseVolume": "0.000000",
+        "quoteVolume": "0.000000",
+        "openInterest": {
+          "long": "93.1",
+          "short": "-12.9"
+        },
+        "fundingRate": {
+          "long": "-0.002552",
+          "short": "0.002552"
+        },
+        "fundingRate24h": "0.002724",
+        "fundingRateUpdateTs": 1796050825,
+        "price": "64.493585",
+        "priceChange24h": "-0.151764",
+        "priceChange24hPercent": "-0.24",
+        "priceHigh": {
+          "oracle": "67.677202",
+          "fill": "64.493585"
+        },
+        "priceLow": {
+          "oracle": "63.202506",
+          "fill": "64.493585"
+        }
+      },
+      {
+        "symbol": "ZEC",
+        "marketIndex": 4,
+        "marketType": "spot",
+        "status": "active",
+        "precision": 8,
+        "limits": {
+          "withdraw": {
+            "max": 6
+          },
+          "deposit": {
+            "max": 327
+          }
+        },
+        "oraclePrice": "750.436983",
+        "baseVolume": "0",
+        "quoteVolume": "0",
+        "deposits": "21",
+        "borrows": "0",
+        "price": "",
+        "priceChange24h": "",
+        "priceChange24hPercent": "",
+        "priceHigh": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        },
+        "priceLow": {
+          "oracle": "0.000000",
+          "fill": "0.000000"
+        }
+      },
+      {
+        "symbol": "ZEC-PERP",
+        "marketIndex": 4,
+        "marketType": "perp",
+        "uiStatus": "visible",
+        "baseAsset": "ZEC",
+        "quoteAsset": "USDT",
+        "status": "active",
+        "precision": 9,
+        "limits": {
+          "leverage": {
+            "min": 1,
+            "max": 10
+          },
+          "amount": {
+            "min": 0.001,
+            "max": 117.002
+          }
+        },
+        "fees": {
+          "maker": -2.5e-05,
+          "taker": 0.0002
+        },
+        "oraclePrice": "750.436983",
+        "markPrice": "750.695000",
+        "baseVolume": "0.012000",
+        "quoteVolume": "8.792784",
+        "openInterest": {
+          "long": "12.792",
+          "short": "-11.607"
+        },
+        "fundingRate": {
+          "long": "-0.00125",
+          "short": "0.00125"
+        },
+        "fundingRate24h": "0.001250",
+        "fundingRateUpdateTs": 1796050825,
+        "price": "743.104833",
+        "priceChange24h": "17.736222",
+        "priceChange24hPercent": "2.42",
+        "priceHigh": {
+          "oracle": "785.321238",
+          "fill": "743.104833"
+        },
+        "priceLow": {
+          "oracle": "717.468437",
+          "fill": "717.818000"
+        }
+      }
+    ]
+  }
+}

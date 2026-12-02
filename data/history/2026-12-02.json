@@ -1,0 +1,92 @@
+[
+ {
+  "t": "2026-12-02 14:10:40 UTC",
+  "t_ict": "2026-12-02 21:10:40 ICT",
+  "funding_mode": "live-fallback",
+  "jup": {
+   "SOL": {
+    "mark": 72.1757,
+    "oi": 39845418.0,
+    "carry_long": 0.0015,
+    "carry_short": 0.0006
+   },
+   "ETH": {
+    "mark": 1669.4196,
+    "oi": 5766746.0,
+    "carry_long": 0.0013,
+    "carry_short": 0.0006
+   },
+   "BTC": {
+    "mark": 59530.09,
+    "oi": 32352225.0,
+    "carry_long": 0.0016,
+    "carry_short": 0.0006
+   }
+  },
+  "fund": {
+   "SOL": {
+    "mark": 72.1315,
+    "oi": 273664.0,
+    "carry_long": -0.125,
+    "carry_short": 0.125
+   },
+   "ETH": {
+    "mark": 1667.225,
+    "oi": 48414.0,
+    "carry_long": -0.125,
+    "carry_short": 0.125
+   },
+   "BTC": {
+    "mark": 59457.0,
+    "oi": 115912.0,
+    "carry_long": -0.125,
+    "carry_short": 0.125
+   }
+  }
+ },
+ {
+  "t": "2026-12-02 15:18:12 UTC",
+  "t_ict": "2026-12-02 22:18:12 ICT",
+  "funding_mode": "live-fallback",
+  "jup": {
+   "SOL": {
+    "mark": 71.8749,
+    "oi": 40012529.0,
+    "carry_long": 0.0015,
+    "carry_short": 0.0006
+   },
+   "ETH": {
+    "mark": 1662.28,
+    "oi": 5740338.0,
+    "carry_long": 0.0013,
+    "carry_short": 0.0006
+   },
+   "BTC": {
+    "mark": 59358.62,
+    "oi": 32988551.0,
+    "carry_long": 0.0017,
+    "carry_short": 0.0006
+   }
+  },
+  "fund": {
+   "SOL": {
+    "mark": 71.835,
+    "oi": 272324.0,
+    "carry_long": -0.125,
+    "carry_short": 0.125
+   },
+   "ETH": {
+    "mark": 1662.18,
+    "oi": 48268.0,
+    "carry_long": -0.125,
+    "carry_short": 0.125
+   },
+   "BTC": {
+    "mark": 59320.45,
+    "oi": 115616.0,
+    "carry_long": -0.125,
+    "carry_short": 0.125
+   }
+  }
+ }
+]

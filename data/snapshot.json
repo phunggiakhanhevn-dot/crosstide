@@ -1,0 +1,412 @@
+{
+  "name": "CrossTide",
+  "fetched_at_ict": "2026-12-02 22:18:12 ICT",
+  "fetched_at_utc": "2026-12-02 15:18:12 UTC",
+  "disclaimer": "Read-only public data. Not financial advice. CrossTide does not place orders, promise returns, or ask for keys. Carry APR is a mechanical 24\u00d7365 conversion for comparison, not an expected yield. Jupiter borrow and Velocity/Drift funding are different mechanisms.",
+  "venues": [
+    {
+      "id": "jupiter",
+      "name": "Jupiter Perps",
+      "ok": true,
+      "data_mode": "live-official",
+      "source": "jupiter-perps-api",
+      "source_url": "https://perps-api.jup.ag/v2",
+      "aum_usd": 668277487.0,
+      "jlp_apr_pct": 20.55,
+      "note": "Jupiter has no funding rate. Open positions pay an hourly borrow fee to the JLP pool.",
+      "docs": "https://perps-api.jup.ag/v2/docs"
+    },
+    {
+      "id": "velocity",
+      "name": "Velocity (rebuilt Drift)",
+      "ok": true,
+      "data_mode": "live-fallback",
+      "source": "velocity-data-api",
+      "source_url": "https://data.velocity.exchange/stats/markets",
+      "docs": "https://data.velocity.exchange/stats/markets",
+      "note": "Live official Velocity Data API, the rebuilt Drift venue. This is a fallback, not the legacy Drift Data API. Legacy https://data.api.drift.trade/contracts failed: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>. Funding APR uses rate \u00d7 24 \u00d7 365 for comparison (Velocity docs use 365.25).",
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+      "legacy_status": {
+        "ok": true,
+        "level": "warn",
+        "message": "Drift is being paused until further notice due to irregular activity in the protocol. Please follow https://x.com/DriftProtocol for further updates.",
+        "source": "https://mainnet-beta-params.s3.eu-west-1.amazonaws.com/params.txt"
+      }
+    }
+  ],
+  "jupiter_markets": [
+    {
+      "asset": "SOL",
+      "venue": "Jupiter Perps",
+      "venue_id": "jupiter",
+      "mechanism": "hourly_borrow",
+      "mark": 71.8749,
+      "change_24h_pct": -1.93,
+      "volume_24h_usd": 114834330.0,
+      "long_oi_usd": 32447988.0,
+      "short_oi_usd": 7564541.0,
+      "long_share_pct": 81.1,
+      "carry_long_hourly_pct": 0.0015,
+      "carry_short_hourly_pct": 0.0006,
+      "carry_long_apr_pct": 13.14,
+      "carry_short_apr_pct": 5.26,
+      "long_util_pct": 9.6,
+      "short_util_pct": 59.61,
+      "available_long_usd": 10000000.0,
+      "available_short_usd": 10000000.0,
+      "ok": true
+    },
+    {
+      "asset": "ETH",
+      "venue": "Jupiter Perps",
+      "venue_id": "jupiter",
+      "mechanism": "hourly_borrow",
+      "mark": 1662.28,
+      "change_24h_pct": -2.34,
+      "volume_24h_usd": 13261721.0,
+      "long_oi_usd": 4323087.0,
+      "short_oi_usd": 1417251.0,
+      "long_share_pct": 75.3,
+      "carry_long_hourly_pct": 0.0013,
+      "carry_short_hourly_pct": 0.0006,
+      "carry_long_apr_pct": 11.39,
+      "carry_short_apr_pct": 5.26,
+      "long_util_pct": 8.01,
+      "short_util_pct": 59.61,
+      "available_long_usd": 20000000.0,
+      "available_short_usd": 20000000.0,
+      "ok": true
+    },
+    {
+      "asset": "BTC",
+      "venue": "Jupiter Perps",
+      "venue_id": "jupiter",
+      "mechanism": "hourly_borrow",
+      "mark": 59358.62,
+      "change_24h_pct": -2.43,
+      "volume_24h_usd": 41735376.0,
+      "long_oi_usd": 28988771.0,
+      "short_oi_usd": 3999780.0,
+      "long_share_pct": 87.9,
+      "carry_long_hourly_pct": 0.0017,
+      "carry_short_hourly_pct": 0.0006,
+      "carry_long_apr_pct": 14.89,
+      "carry_short_apr_pct": 5.26,
+      "long_util_pct": 36.55,
+      "short_util_pct": 59.61,
+      "available_long_usd": 20000000.0,
+      "available_short_usd": 20000000.0,
+      "ok": true
+    }
+  ],
+  "drift_markets": [
+    {
+      "asset": "SOL",
+      "venue": "Velocity (rebuilt Drift)",
+      "venue_id": "velocity",
+      "mechanism": "funding",
+      "mark": 71.835,
+      "change_24h_pct": -1.21,
+      "volume_24h_usd": 5408.0,
+      "long_oi_usd": 135747.0,
+      "short_oi_usd": 136577.0,
+      "long_share_pct": 49.8,
+      "open_interest_usd": 272324.0,
+      "carry_long_hourly_pct": -0.125,
+      "carry_short_hourly_pct": 0.125,
+      "carry_long_apr_pct": -1095.0,
+      "carry_short_apr_pct": 1095.0,
+      "funding_24h_hourly_pct": 0.125,
+      "funding_updated_ts": 1796223611,
+      "ok": true,
+      "raw_market_name": "SOL-PERP"
+    },
+    {
+      "asset": "ETH",
+      "venue": "Velocity (rebuilt Drift)",
+      "venue_id": "velocity",
+      "mechanism": "funding",
+      "mark": 1662.18,
+      "change_24h_pct": -1.53,
+      "volume_24h_usd": 694.0,
+      "long_oi_usd": 22232.0,
+      "short_oi_usd": 26036.0,
+      "long_share_pct": 46.1,
+      "open_interest_usd": 48268.0,
+      "carry_long_hourly_pct": -0.125,
+      "carry_short_hourly_pct": 0.125,
+      "carry_long_apr_pct": -1095.0,
+      "carry_short_apr_pct": 1095.0,
+      "funding_24h_hourly_pct": 0.125,
+      "funding_updated_ts": 1796223611,
+      "ok": true,
+      "raw_market_name": "ETH-PERP"
+    },
+    {
+      "asset": "BTC",
+      "venue": "Velocity (rebuilt Drift)",
+      "venue_id": "velocity",
+      "mechanism": "funding",
+      "mark": 59320.45,
+      "change_24h_pct": -1.74,
+      "volume_24h_usd": 633.0,
+      "long_oi_usd": 55085.0,
+      "short_oi_usd": 60531.0,
+      "long_share_pct": 47.6,
+      "open_interest_usd": 115616.0,
+      "carry_long_hourly_pct": -0.125,
+      "carry_short_hourly_pct": 0.125,
+      "carry_long_apr_pct": -1095.0,
+      "carry_short_apr_pct": 1095.0,
+      "funding_24h_hourly_pct": 0.125,
+      "funding_updated_ts": 1796223611,
+      "ok": true,
+      "raw_market_name": "BTC-PERP"
+    }
+  ],
+  "velocity_extra_markets": [
+    {
+      "asset": "HYPE",
+      "venue": "Velocity (rebuilt Drift)",
+      "venue_id": "velocity",
+      "mechanism": "funding",
+      "mark": 66.4827,
+      "change_24h_pct": -3.62,
+      "volume_24h_usd": 1384.0,
+      "long_oi_usd": 9214.0,
+      "short_oi_usd": 2852.0,
+      "long_share_pct": 76.4,
+      "open_interest_usd": 12066.0,
+      "carry_long_hourly_pct": -0.2457,
+      "carry_short_hourly_pct": 0.2457,
+      "carry_long_apr_pct": -2152.33,
+      "carry_short_apr_pct": 2152.33,
+      "funding_24h_hourly_pct": 0.2646,
+      "funding_updated_ts": 1796223611,
+      "ok": true,
+      "raw_market_name": "HYPE-PERP"
+    },
+    {
+      "asset": "ZEC",
+      "venue": "Velocity (rebuilt Drift)",
+      "venue_id": "velocity",
+      "mechanism": "funding",
+      "mark": 787.105,
+      "change_24h_pct": -6.03,
+      "volume_24h_usd": 0.0,
+      "long_oi_usd": 10284.0,
+      "short_oi_usd": 9136.0,
+      "long_share_pct": 53.0,
+      "open_interest_usd": 19420.0,
+      "carry_long_hourly_pct": -0.125,
+      "carry_short_hourly_pct": 0.125,
+      "carry_long_apr_pct": -1095.0,
+      "carry_short_apr_pct": 1095.0,
+      "funding_24h_hourly_pct": 0.1442,
+      "funding_updated_ts": 1796223611,
+      "ok": true,
+      "raw_market_name": "ZEC-PERP"
+    }
+  ],
+  "carry_compare": [
+    {
+      "asset": "SOL",
+      "jupiter_mark": 71.8749,
+      "funding_mark": 71.835,
+      "jupiter_long_apr_pct": 13.14,
+      "jupiter_short_apr_pct": 5.26,
+      "funding_long_apr_pct": -1095.0,
+      "funding_short_apr_pct": 1095.0,
+      "funding_venue": "Velocity (rebuilt Drift)",
+      "funding_ok": true
+    },
+    {
+      "asset": "ETH",
+      "jupiter_mark": 1662.28,
+      "funding_mark": 1662.18,
+      "jupiter_long_apr_pct": 11.39,
+      "jupiter_short_apr_pct": 5.26,
+      "funding_long_apr_pct": -1095.0,
+      "funding_short_apr_pct": 1095.0,
+      "funding_venue": "Velocity (rebuilt Drift)",
+      "funding_ok": true
+    },
+    {
+      "asset": "BTC",
+      "jupiter_mark": 59358.62,
+      "funding_mark": 59320.45,
+      "jupiter_long_apr_pct": 14.89,
+      "jupiter_short_apr_pct": 5.26,
+      "funding_long_apr_pct": -1095.0,
+      "funding_short_apr_pct": 1095.0,
+      "funding_venue": "Velocity (rebuilt Drift)",
+      "funding_ok": true
+    }
+  ],
+  "prediction_markets": {
+    "status": "planned",
+    "network": "solana-devnet",
+    "note": "A read-only PREDICT pm-AMM panel is planned for mid-week, using public devnet RPC only. No swaps and no mainnet volume in this $0 build."
+  },
+  "telegram": {
+    "status": "sketched",
+    "sends": false,
+    "note": "Command list only. Nothing is sent. A later bot will read TELEGRAM_BOT_TOKEN from a local gitignored .env. Never paste that token, a seed phrase, or a key in chat.",
+    "commands": [
+      {
+        "command": "/start",
+        "summary": "Introduce CrossTide, the read-only rule, and the disclaimer. No keys, no orders."
+      },
+      {
+        "command": "/status",
+        "summary": "Latest snapshot time, venue health, and marks for SOL, ETH, and BTC."
+      },
+      {
+        "command": "/carry",
+        "summary": "Compare Jupiter hourly borrow with Velocity/Drift hourly funding, plus the 24\u00d7365 APR view."
+      },
+      {
+        "command": "/alerts",
+        "summary": "Print the current dry-run crowding and utilization alerts."
+      },
+      {
+        "command": "/venues",
+        "summary": "Show which public APIs are live, on a fallback, on a cached sample, or down."
+      },
+      {
+        "command": "/help",
+        "summary": "List these commands and remind the user that nothing is sent until a local bot token exists."
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "severity": "info",
+      "asset": "SOL",
+      "title": "SOL Jupiter book is crowded long",
+      "detail": "Longs are 81.1% of long+short OI."
+    },
+    {
+      "severity": "info",
+      "asset": "ETH",
+      "title": "ETH Jupiter book is crowded long",
+      "detail": "Longs are 75.3% of long+short OI."
+    },
+    {
+      "severity": "info",
+      "asset": "BTC",
+      "title": "BTC Jupiter book is crowded long",
+      "detail": "Longs are 87.9% of long+short OI."
+    }
+  ],
+  "sources": [
+    {
+      "name": "jupiter-jlp-info",
+      "url": "https://perps-api.jup.ag/v2/jlp-info",
+      "ok": true,
+      "status": 200,
+      "ms": 1756,
+      "error": null,
+      "bytes": 4316
+    },
+    {
+      "name": "jupiter-market-stats-SOL",
+      "url": "https://perps-api.jup.ag/v2/market-stats?mint=So11111111111111111111111111111111111111112",
+      "ok": true,
+      "status": 200,
+      "ms": 1663,
+      "error": null,
+      "bytes": 142
+    },
+    {
+      "name": "jupiter-pool-info-SOL",
+      "url": "https://perps-api.jup.ag/v2/pool-info?mint=So11111111111111111111111111111111111111112",
+      "ok": true,
+      "status": 200,
+      "ms": 1682,
+      "error": null,
+      "bytes": 301
+    },
+    {
+      "name": "jupiter-market-stats-ETH",
+      "url": "https://perps-api.jup.ag/v2/market-stats?mint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "ok": true,
+      "status": 200,
+      "ms": 1411,
+      "error": null,
+      "bytes": 141
+    },
+    {
+      "name": "jupiter-pool-info-ETH",
+      "url": "https://perps-api.jup.ag/v2/pool-info?mint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "ok": true,
+      "status": 200,
+      "ms": 1830,
+      "error": null,
+      "bytes": 301
+    },
+    {
+      "name": "jupiter-market-stats-BTC",
+      "url": "https://perps-api.jup.ag/v2/market-stats?mint=3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "ok": true,
+      "status": 200,
+      "ms": 1380,
+      "error": null,
+      "bytes": 150
+    },
+    {
+      "name": "jupiter-pool-info-BTC",
+      "url": "https://perps-api.jup.ag/v2/pool-info?mint=3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "ok": true,
+      "status": 200,
+      "ms": 1615,
+      "error": null,
+      "bytes": 302
+    },
+    {
+      "name": "drift-contracts",
+      "url": "https://data.api.drift.trade/contracts",
+      "ok": false,
+      "status": null,
+      "ms": 28,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+      "bytes": 0
+    },
+    {
+      "name": "drift-contracts-alt",
+      "url": "https://data-master.api.drift.trade/contracts",
+      "ok": false,
+      "status": null,
+      "ms": 18,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+      "bytes": 0
+    },
+    {
+      "name": "drift-contracts-alt",
+      "url": "https://data-staging.api.drift.trade/contracts",
+      "ok": false,
+      "status": null,
+      "ms": 16,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+      "bytes": 0
+    },
+    {
+      "url": "https://mainnet-beta-params.s3.eu-west-1.amazonaws.com/params.txt",
+      "ok": true,
+      "status": 200,
+      "ms": 235,
+      "error": null,
+      "bytes": 217,
+      "name": "drift-legacy-params"
+    },
+    {
+      "name": "velocity-stats-markets",
+      "url": "https://data.velocity.exchange/stats/markets",
+      "ok": true,
+      "status": 200,
+      "ms": 1473,
+      "error": null,
+      "bytes": 5671
+    }
+  ]
+}
